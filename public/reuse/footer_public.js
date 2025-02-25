@@ -21,8 +21,10 @@ class Footer extends HTMLElement {
                             <ul>
                                 <li><i class="bx bx-chevron-right"></i> <a href="/index.html">Home</a></li>
                                 <li><i class="bx bx-chevron-right"></i> <a href="../about/about.html">About</a></li>
-                                <li><i class="bx bx-chevron-right"></i> <a href="../main-event/main-event.html">Main Event</a></li>
-                                <li><i class="bx bx-chevron-right"></i> <a href="https://ticket.tedxundip.org">Order Ticket Now</a></li>
+                                <li><i class="bx bx-chevron-right"></i> <a href="https://ticket.tedxundip.org" target="_blank">Order Ticket
+                                Now</a></li>
+                                <li><i class="bx bx-chevron-right"></i> <a href="#">FAQ</a>
+                                </li>
                             </ul>
                         </div>
                         <div class="col-lg-3 col-md-6 footer-links">

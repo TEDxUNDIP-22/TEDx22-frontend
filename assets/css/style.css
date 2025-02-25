@@ -843,6 +843,9 @@ html::-webkit-scrollbar-thumb:active {
   #hero {
     height: auto;
   }
+  #event {
+    height: auto;
+  }
 
   #hero .container {
     padding-top: 130px;
@@ -1507,7 +1510,9 @@ section {
 # Event Section 
 --------------------------------------------------------------*/
 #event {
-  background: #1A1814;
+  background: url('/assets/img/cs1.png');
+  height: 350px;
+  
 }
 
 /*--------------------------------------------------------------
@@ -1527,7 +1532,6 @@ section {
   width: 100%;
   height: 100%;
 }
-
 
 /*--------------------------------------------------------------
 # Footer
